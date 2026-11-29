@@ -47,7 +47,7 @@ python3 - "$temporary/SignatureSeed.swift" "$stage" "$extension" <<'PY'
 import pathlib, plistlib, secrets, sys
 seed, host, extension = map(pathlib.Path,sys.argv[1:])
 seed.write_text("import Foundation\nlet signatureSeed = Data([" + ",".join(map(str,secrets.token_bytes(32))) + "])\n")
-common = dict(CFBundleInfoDictionaryVersion="6.0", CFBundleVersion="4", CFBundleShortVersionString="1.0.3",
+common = dict(CFBundleInfoDictionaryVersion="6.0", CFBundleVersion="5", CFBundleShortVersionString="1.0.4",
               NSHumanReadableCopyright="Made by Sourish Mukherjee · FOI Studios · 2026",
               CFBundleDevelopmentRegion="en", LSMinimumSystemVersion="13.0")
 def info(folder, **values):

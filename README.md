@@ -4,7 +4,9 @@ Play a YouTube video's original 5.1 soundtrack through your surround system whil
 
 **Made by Sourish Mukherjee (@msourish), FOI Studios, Kolkata.** [GitHub profile](https://github.com/msourish) · [FOI Studios](https://foistudios.in)
 
-[Download the Mac app for Apple silicon](https://github.com/msourish/FOI-YouTube-Surround/releases/download/v1.0.3/FOI-YouTube-Surround-1.0.3-macOS-arm64.zip) · [Release notes](https://github.com/msourish/FOI-YouTube-Surround/releases/tag/v1.0.3)
+[Download FOI YouTube Surround 1.0.4 for Apple silicon](https://github.com/msourish/FOI-YouTube-Surround/releases/download/v1.0.4/FOI-YouTube-Surround-1.0.4-macOS-arm64.zip) · [Release notes](https://github.com/msourish/FOI-YouTube-Surround/releases/tag/v1.0.4)
+
+Version **1.0.4 (build 5)** updates the bundled YouTube reader to yt-dlp 2026.11.23. This fixes a case where an earlier version reported that a video had no original 5.1 track, even when YouTube offered one.
 
 ## How it works
 
@@ -31,24 +33,24 @@ You need an Apple silicon Mac, macOS 13 or later, Safari, and a working FOI Surr
    brew install python node
    ```
 
-2. Download and unzip **FOI-YouTube-Surround-1.0.3-macOS-arm64.zip** from the release. Move **FOI YouTube Surround.app** to Applications or your own Applications folder, then open it. This is a locally signed development build. If Gatekeeper blocks the verified download, follow Apple's per-app **Open Anyway** procedure in **System Settings → Privacy & Security**. [GitHub release](https://github.com/msourish/FOI-YouTube-Surround/releases/tag/v1.0.3) · [Apple’s app-opening guide](https://support.apple.com/en-us/102445)
+2. Download and unzip **FOI-YouTube-Surround-1.0.4-macOS-arm64.zip** from the release. Move **FOI YouTube Surround.app** to Applications or your own Applications folder, then open it. If you already have the companion installed, quit it and replace the existing app in that same folder. Open the updated companion and reload your YouTube tab. This is a locally signed development build. If Gatekeeper blocks the verified download, follow Apple's per-app **Open Anyway** procedure in **System Settings → Privacy & Security**. [GitHub release](https://github.com/msourish/FOI-YouTube-Surround/releases/tag/v1.0.4) · [Apple’s app-opening guide](https://support.apple.com/en-us/102445)
 3. In **Safari → Settings → Advanced**, enable **Show features for web developers**. Then select **Developer → Allow unsigned extensions**. On Safari 16, enable **Show Develop menu in menu bar** and choose **Develop → Allow Unsigned Extensions**. Safari resets this switch when you quit. [Apple’s extension testing instructions](https://developer.apple.com/documentation/safariservices/running-your-safari-web-extension)
 4. In the companion, click **Open Safari Extensions**. Enable **FOI YouTube Surround**, open a YouTube watch page, and allow the extension on **youtube.com** when prompted. Reload the page if it was already open.
 
 ## 3. Listen and verify
 
-With the monitor running, open the test video below and click **5.1** beside the gear. Wait for **Original 5.1 · FOI Monitor**. Keep the listening level low for the first check. As the video calls each speaker, watch the corresponding monitor meter and listen at that speaker. [5.1 Dolby Surround Test on YouTube](https://www.youtube.com/watch?v=PqVCPE8_ntE)
+With the monitor running, open the speaker test and click **5.1** beside the gear. Wait for **Original 5.1 · FOI Monitor**, then play from the beginning at a comfortable volume. The first six cues play front left, front right, centre, surround right, surround left and subwoofer. The last cue ends at about **1:07**. [Play the speaker test on YouTube](https://www.youtube.com/watch?v=In1Y_QgJuAM)
 
-In the studio test on 22 November 2026, version **1.0.2** played the video's original 48 kHz AC-3 track from Safari. FOI's monitor recorded the correct speaker as the strongest channel in **127 of 127** sampled windows. These readings were taken at the monitor input. Version **1.0.3** is the public package.
+I tested **1.0.4** in Safari on 29 November 2026. The companion played the original 48 kHz Dolby Digital (AC-3) track, and I heard each cue at its named speaker on my Sony HT-S20R. FOI Monitor recorded the expected input as the strongest channel in **221 of 221 active readings**.
 
-| Speaker named in the video | Correct readings |
+| Speaker cue | Matching active readings |
 | --- | ---: |
-| Front left | 23 / 23 |
-| Front right | 23 / 23 |
-| Centre | 28 / 28 |
-| Subwoofer (LFE) | 11 / 11 |
-| Surround left | 21 / 21 |
-| Surround right | 21 / 21 |
+| Front left | 37 / 37 |
+| Front right | 38 / 38 |
+| Centre | 37 / 37 |
+| Surround right | 37 / 37 |
+| Surround left | 37 / 37 |
+| Subwoofer (LFE) | 35 / 35 |
 
 ## Troubleshooting
 

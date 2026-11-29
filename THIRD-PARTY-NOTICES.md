@@ -4,12 +4,12 @@ FOI YouTube Surround bundles the upstream yt-dlp Python zip application in `nati
 
 | Component | Version | License | Upstream source |
 | --- | --- | --- | --- |
-| yt-dlp | 2026.10.26 | Unlicense | [yt-dlp release](https://github.com/yt-dlp/yt-dlp/releases/tag/2026.10.26) |
+| yt-dlp | 2026.11.23 | Unlicense | [yt-dlp release](https://github.com/yt-dlp/yt-dlp/releases/tag/2026.11.23) |
 | yt-dlp-ejs | 0.8.0 | Unlicense | [yt-dlp/ejs](https://github.com/yt-dlp/ejs) |
 | Meriyah | 6.1.4 | ISC | [meriyah/meriyah](https://github.com/meriyah/meriyah) |
 | Astring | 1.9.0 | MIT | [davidbonnet/astring](https://github.com/davidbonnet/astring) |
 
-The SHA-256 digest of the bundled yt-dlp file is `e51e69e89489f199530f13d32a4342da3ddb2cf34842f364603a066db05afbf3`. The yt-dlp license is also shipped as [YT-DLP-LICENSE.txt](native/resolver/YT-DLP-LICENSE.txt). Meriyah and Astring are bundled inside yt-dlp-ejs. Their original notices also appear in `yt_dlp_ejs/yt/solver/lib.min.js` inside the zip application.
+The SHA-256 digest of the bundled yt-dlp file is `e8665ed64d6b9172773e812f891fb707a0cb1ee8d9ef4fc1acb00cabee4c5256`. The yt-dlp license is also shipped as [YT-DLP-LICENSE.txt](native/resolver/YT-DLP-LICENSE.txt). Meriyah and Astring are bundled inside yt-dlp-ejs. Their original notices also appear in `yt_dlp_ejs/yt/solver/lib.min.js` inside the zip application.
 
 ## Meriyah
 
